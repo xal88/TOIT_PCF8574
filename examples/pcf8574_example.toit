@@ -7,7 +7,7 @@ A basic example for the PCF8574.
 */
 
 import gpio
-import serial.protocols.i2c as i2c
+import i2c
 import pcf8574 show *
 
 main:

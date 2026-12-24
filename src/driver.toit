@@ -4,7 +4,6 @@
 
 import binary show BIG_ENDIAN
 import serial
-import serial.protocols.i2c as i2c
 import gpio
 
 /**
@@ -12,7 +11,7 @@ TOIT driver PCF8574 i2c I/O port expander
 */
 
 class PCF8574:
-  device_ /i2c.Device
+  device_ /serial.Device
 
   /** The default I2C address base for the PCF8574 plus Jumper setting A2, A1, A0 */
   static I2C_ADDRESS ::= 0x20
